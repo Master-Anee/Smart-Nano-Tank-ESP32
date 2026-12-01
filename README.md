@@ -1649,32 +1649,26 @@ The hero-image area near the top of this README is a separate presentation space
   <tr>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 05 · Upper-tank controller and sensor cable</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Device/Upper Nano Tank Tron.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/devices/upper-tank-sensor-cable.jpg</code></sub>
+      <img width="960" height="1280" alt="Upper Nano Tank Tron" src="https://github.com/user-attachments/assets/7bd94d4d-3776-4f93-8dec-d2c4b61125b6" />
     </td>
     <td width="50%" valign="top" align="center">
-      <strong>IMAGE 06 · Lower-tank controller enclosure and OLED</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Device/Lower Tank Tron.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/devices/lower-tank-controller.jpg</code></sub>
+      <strong>IMAGE 06 · Lower-tank controller enclosure and OLED</strong><img width="960" height="1280" alt="Lower Tank Tron 1" src="https://github.com/user-attachments/assets/078c8f76-2fc0-4099-a6e4-4743fcc17162" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 07 · Second view of the lower-tank controller</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Device/Lower Tank Tron 1.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/devices/lower-tank-controller-detail.jpg</code></sub>
+<img width="960" height="1280" alt="Lower Tank Tron" src="https://github.com/user-attachments/assets/00433408-22ed-43a2-9da1-9e7889360c2d" />
     </td>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 08 · OLED tank-status screen close-up</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Device/Nano Tank Tron Dispaly.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/devices/oled-display.jpg</code></sub>
+<img width="3024" height="4032" alt="Nano Tank Tron Dispaly" src="https://github.com/user-attachments/assets/4e9479dc-55d3-43d6-99d0-f7d7774a9662" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 09 · Upper node compared with printed PCB layout</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Device/upper Tank Device Circuit Comparision on pcb printred on paper.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/devices/upper-node-layout-comparison.jpg</code></sub>
+<img width="960" height="1280" alt="upper Tank Device Circuit Comparision on pcb printred on paper" src="https://github.com/user-attachments/assets/0bd38d86-a828-4a83-bb92-bb42f78222f4" />
     </td>
     <td width="50%"></td>
   </tr>
@@ -1686,25 +1680,21 @@ The hero-image area near the top of this README is a separate presentation space
   <tr>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 10 · Firmware source open in the development environment</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Device/Nano Tank Tron IDE code Snipt.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/firmware/firmware-development.jpg</code></sub>
+<img width="3024" height="4032" alt="Nano Tank Tron IDE code Snipt" src="https://github.com/user-attachments/assets/8b4eb5c1-46bb-47f5-861a-ba861d209700" />
     </td>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 11 · AUTO, MANUAL, target, and timer controls</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Dashboard/All Auto,Manual,target,timer Settings.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/dashboard/control-settings.jpg</code></sub>
+<img width="1549" height="967" alt="All Auto,Manual,target,timer Settings" src="https://github.com/user-attachments/assets/5c62c20e-b4fa-4ab8-aec8-03ff12c4300a" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 12 · Live tank and pump animation</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Dashboard/Live Animation.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/dashboard/live-animation.jpg</code></sub>
+<img width="1224" height="900" alt="Live Animation" src="https://github.com/user-attachments/assets/c9d56fce-294e-40ba-91a5-a9d357593ce1" />
     </td>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 13 · Live telemetry and operating data</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Dashboard/Live Data.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/dashboard/live-data.jpg</code></sub>
+<img width="1576" height="841" alt="Live Data" src="https://github.com/user-attachments/assets/a8ec61ef-d4a6-4681-8513-af79b06ba142" />
     </td>
   </tr>
 </table>
@@ -1715,56 +1705,47 @@ The hero-image area near the top of this README is a separate presentation space
   <tr>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 14 · Dashboard landing page</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Dashboard/DashBoard.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/dashboard/dashboard-home.jpg</code></sub>
+<img width="1600" height="800" alt="DashBoard" src="https://github.com/user-attachments/assets/9d097657-7649-4c57-8b0d-55402d097287" />
     </td>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 15 · Dashboard navigation tabs</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Dashboard/All Tabs.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/dashboard/dashboard-tabs.jpg</code></sub>
+<img width="1513" height="221" alt="All Tabs" src="https://github.com/user-attachments/assets/0371cf4d-199f-424d-b602-936df8056f4d" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 16 · Device configuration screen</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Dashboard/Device Settings.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/dashboard/device-settings.jpg</code></sub>
+<img width="1579" height="921" alt="Device Settings" src="https://github.com/user-attachments/assets/65a7cd2f-dea6-4cbb-b73b-68c7f1e2811c" />
     </td>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 17 · Home Wi-Fi connected status</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Dashboard/Wifi Connected.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/dashboard/wifi-connected.jpg</code></sub>
+<img width="950" height="692" alt="Wifi Connected" src="https://github.com/user-attachments/assets/e650bda5-7ad9-4452-9fe4-6a203a06f9da" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 18 · Device login page and local browser address</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Dashboard/Device Login  search nanotanktron.local in chrome.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/dashboard/device-login.jpg</code></sub>
+<img width="1600" height="813" alt="Device Login  search nanotanktron local in chrome" src="https://github.com/user-attachments/assets/0d1c15b2-3371-4047-af12-195edd16af7d" />
     </td>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 19 · Laptop showing the live dashboard beside controller</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Dashboard/Nano Tank TRon Live Dashboard.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/dashboard/live-dashboard-laptop.jpg</code></sub>
+<img width="3024" height="4032" alt="Nano Tank TRon Live Dashboard" src="https://github.com/user-attachments/assets/ffa63400-04fc-4271-8def-721c6309b1b7" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 20 · Dashboard accessed through the home Wi-Fi network</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Device Installing & Setting/Accessing Device Through Home Wifi.jpg</code><br><strong>Recommended repository path:</strong> <code>assets/images/installation/home-wifi-dashboard-access.jpg</code></sub>
+<img width="643" height="378" alt="Accessing Device Through Home Wifi" src="https://github.com/user-attachments/assets/032b7645-c737-4841-abfe-a04cac3452e7" />
     </td>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 21 · Connecting the controller to home Wi-Fi</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Device Installing & Setting/Connecting to Home Wifi.jpg</code><br><strong>Recommended repository path:</strong> <code>assets/images/installation/home-wifi-setup.jpg</code></sub>
+<img width="648" height="257" alt="Connecting to Home Wifi" src="https://github.com/user-attachments/assets/87774ab6-ad1a-4e96-b116-5565d78c9328" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 22 · Phone Wi-Fi connection/setup screens — redact credentials first</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Device Installing & Setting/Device Connection.jpg</code><br><strong>Recommended repository path:</strong> <code>assets/images/installation/phone-wifi-setup-redacted.jpg</code></sub>
+<img width="904" height="575" alt="Device Connection" src="https://github.com/user-attachments/assets/ce57c520-3c33-49fc-bd9f-af24aea8cbd3" />
     </td>
     <td width="50%"></td>
   </tr>
@@ -1776,56 +1757,47 @@ The hero-image area near the top of this README is a separate presentation space
   <tr>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 23 · Full EasyEDA PCB layout</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/PCB/PCB_Design_EasyEDA1.jpg</code><br><strong>Recommended repository path:</strong> <code>assets/images/pcb/easyeda-layout-full.jpg</code></sub>
+<img width="1761" height="858" alt="PCB_Design_EasyEDA1" src="https://github.com/user-attachments/assets/2a2ad956-c56c-4fc2-a1b5-b8b7a62b89e7" />
     </td>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 24 · Detailed PCB artwork, pads, connectors, and labels</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/PCB/PCB_Design_EasyEDA2.jpg</code><br><strong>Recommended repository path:</strong> <code>assets/images/pcb/easyeda-layout-detail.jpg</code></sub>
+<img width="1036" height="588" alt="PCB_Design_EasyEDA2" src="https://github.com/user-attachments/assets/c8f3cfcf-2c0a-4044-81c0-0fcf09dd274e" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 25 · Printed PCB layout used for physical fit checking</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/PCB/Checking PCB On Paper.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/pcb/pcb-paper-fit-check.jpg</code></sub>
+<img width="960" height="1280" alt="Checking PCB On Paper" src="https://github.com/user-attachments/assets/b7f95e83-bc5b-4e1d-a2e2-e2140f6c00bb" />
     </td>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 26 · Manufactured PCB received from fabrication</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/PCB/PCB Received.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/pcb/manufactured-pcb.jpg</code></sub>
+<img width="960" height="1280" alt="PCB Received" src="https://github.com/user-attachments/assets/288380e2-999a-4391-991d-c45aa71beb49" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 27 · Second view of the manufactured PCB</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/PCB/PCB Received 1.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/pcb/manufactured-pcb-detail.jpg</code></sub>
+<img width="960" height="1280" alt="PCB Received 1" src="https://github.com/user-attachments/assets/4c0d2d08-fcda-45b0-8274-88378a4558c2" />
     </td>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 28 · Assembled PCB with ESP32, relay, and components — view 1</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/PCB/Components Solder On PCB 1.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/pcb/assembled-pcb-01.jpg</code></sub>
+<img width="960" height="1280" alt="Components Solder On PCB 1" src="https://github.com/user-attachments/assets/077c80d4-93fb-4ab5-bcdc-3eae014ec3bc" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 29 · Assembled PCB — view 2</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/PCB/Components Solder On PCB 2.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/pcb/assembled-pcb-02.jpg</code></sub>
+<img width="960" height="1280" alt="Components Solder On PCB 2" src="https://github.com/user-attachments/assets/c1b4fafb-2288-4e88-b312-4821541629f7" />
     </td>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 30 · Assembled PCB — component placement close-up</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/PCB/Components Solder On PCB 3.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/pcb/assembled-pcb-03.jpg</code></sub>
+<img width="960" height="1280" alt="Components Solder On PCB 3" src="https://github.com/user-attachments/assets/b8b673c8-314c-4370-a778-156209487ed0" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 31 · Assembled PCB — side and terminal view</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/PCB/Components Solder On PCB 4.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/pcb/assembled-pcb-04.jpg</code></sub>
+<img width="960" height="1280" alt="Components Solder On PCB 4" src="https://github.com/user-attachments/assets/c0c08f75-94d5-4ff7-b8e5-57a7793da9a5" />
     </td>
     <td width="50%"></td>
   </tr>
@@ -1837,25 +1809,21 @@ The hero-image area near the top of this README is a separate presentation space
   <tr>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 32 · Enclosure placed over the printed board reference — view 1</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Device/pcb printred on paper 1.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/devices/enclosure-pcb-fit-01.jpg</code></sub>
+<img width="1242" height="674" alt="WhatsApp Image 2026-12-01 at 10 35 23 PM" src="https://github.com/user-attachments/assets/8a858b8b-a8c6-405c-88e6-6afd74351ef8" />
     </td>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 33 · Controller enclosure and wiring over printed reference — view 2</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Device/pcb printred on paper 2.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/devices/enclosure-pcb-fit-02.jpg</code></sub>
+<img width="1242" height="674" alt="WhatsApp Image 2026-12-01 at 10 35 23 PM" src="https://github.com/user-attachments/assets/f7981e94-fccd-4a04-b580-9eadb4889a3c" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 34 · Controller and cable placement over printed reference — view 3</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Device/pcb printred on paper3.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/devices/enclosure-pcb-fit-03.jpg</code></sub>
+      <img width="1242" height="663" alt="WhatsApp Image 2026-12-01 at 10 42 19 PM (1)" src="https://github.com/user-attachments/assets/126c95ca-36a4-4519-960a-f6a919f1926c" />
     </td>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 35 · Complete installation wiring overview</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Device Installing & Setting/NanoTankTron Installation.jpg</code><br><strong>Recommended repository path:</strong> <code>assets/images/installation/nano-tank-tron-installation.jpg</code></sub>
+<img width="655" height="416" alt="NanoTankTron Installation" src="https://github.com/user-attachments/assets/a288dac0-c671-450f-a54c-90e5ce46637e" />
     </td>
   </tr>
 </table>
