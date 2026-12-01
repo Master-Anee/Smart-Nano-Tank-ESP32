@@ -33,7 +33,6 @@ An ESP32-powered embedded system that monitors two water tanks, manages pump ope
       <h2><img width="3024" height="4032" alt="Nano Tank Tron IDE code Snipt" src="https://github.com/user-attachments/assets/f4570004-f93e-4636-8e0e-9c415b6a2ad3" />
 
 </h2>
-      <p><sub><img width="1224" height="900" alt="Live Animation" src="https://github.com/user-attachments/assets/0b5ce2d4-a0dc-4e16-b871-048fec48bd16" />
 </sub></p>
       <br>
     </td>
@@ -1639,8 +1638,7 @@ The hero-image area near the top of this README is a separate presentation space
     </td>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 04 · ESP_LT lower-tank / pump wireless node</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Device/WireLess Lower Tank Device.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/devices/lower-tank-node.jpg</code></sub>
+      <img width="1280" height="960" alt="WireLess Lower Tank Device" src="https://github.com/user-attachments/assets/59b46636-df58-4e0b-80c8-a0730b88e844" />
     </td>
   </tr>
 </table>
