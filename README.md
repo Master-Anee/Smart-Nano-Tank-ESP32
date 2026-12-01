@@ -30,11 +30,11 @@ An ESP32-powered embedded system that monitors two water tanks, manages pump ope
   <tr>
     <td width="48%" align="center" valign="middle">
       <br>
-      <h2>![Uploading Nano Tank Tron IDE code Snipt.jpeg…]()
+      <h2><img width="3024" height="4032" alt="Nano Tank Tron IDE code Snipt" src="https://github.com/user-attachments/assets/f4570004-f93e-4636-8e0e-9c415b6a2ad3" />
+
 </h2>
-      <p><strong>PASTE YOUR BEST PROJECT PHOTO HERE</strong></p>
-      <p><sub>Recommended: controller units + custom PCB + live dashboard in one clean shot.</sub></p>
-      <p><sub>Suggested path: <code>assets/images/project/nano-tank-tron-hero.jpg</code></sub></p>
+      <p><sub><img width="1224" height="900" alt="Live Animation" src="https://github.com/user-attachments/assets/0b5ce2d4-a0dc-4e16-b871-048fec48bd16" />
+</sub></p>
       <br>
     </td>
     <td width="52%" valign="middle">
