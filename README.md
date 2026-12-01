@@ -1625,20 +1625,17 @@ The hero-image area near the top of this README is a separate presentation space
   <tr>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 01 · Complete project, two controller enclosures, and PCB</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/PCB/Both Device in front of Pcb.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/project/nano-tank-tron-hero.jpg</code></sub>
+      <img width="1280" height="960" alt="Both Device in front of Pcb" src="https://github.com/user-attachments/assets/9113b9fb-7f59-4789-bdd0-a09263d25df7" />
     </td>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 02 · Single-controller unit for both tanks</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Device/Single Device for both Tanks.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/devices/single-controller.jpg</code></sub>
+      <img width="1280" height="960" alt="Single Device for both Tanks" src="https://github.com/user-attachments/assets/cdc4da35-c150-41ce-a33a-dca678a49850" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <strong>IMAGE 03 · ESP_UT upper-tank wireless node</strong>
-      <p>📷 <strong>PASTE IMAGE HERE</strong></p>
-      <sub><strong>Original file:</strong> <code>Images/Device/Wireless Upper Tank Device.jpeg</code><br><strong>Recommended repository path:</strong> <code>assets/images/devices/upper-tank-node.jpg</code></sub>
+      <strong>IMAGE 03 · Upper-tank wireless node</strong>
+      <img width="1280" height="960" alt="Wireless Upper Tank Device" src="https://github.com/user-attachments/assets/fb058d0c-dfd9-4922-8275-f418ac1560cb" />
     </td>
     <td width="50%" valign="top" align="center">
       <strong>IMAGE 04 · ESP_LT lower-tank / pump wireless node</strong>
