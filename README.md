@@ -1,86 +1,153 @@
 <div align="center">
-  <h1>💧 NANO TANK TRON</h1>
-  <h3>ESP32-Based Smart Water-Tank Monitoring & Automatic Pump-Control System</h3>
-  <p>
-    <strong>Monitor tank levels. Protect the pump. Control the system locally.</strong>
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/Platform-ESP32-00979D?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32">
-    <img src="https://img.shields.io/badge/Firmware-Arduino%20C%2B%2B-00599C?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino C++">
-    <img src="https://img.shields.io/badge/Interface-Local%20Web%20Dashboard-2563EB?style=for-the-badge" alt="Local web dashboard">
-    <img src="https://img.shields.io/badge/Status-Engineering%20Prototype-orange?style=for-the-badge" alt="Engineering prototype">
-  </p>
+
+# 💧 NANO TANK TRON
+
+### SMART WATER-TANK MONITORING & AUTOMATIC PUMP CONTROL
+
+**Sense smarter. Fill safer. Stay in control.**
+
+An ESP32-powered embedded system that monitors two water tanks, manages pump operation, and puts live system information at your fingertips.
+
+<p>
+  <img src="https://img.shields.io/badge/Platform-ESP32-00979D?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32">
+  <img src="https://img.shields.io/badge/Firmware-Arduino%20C%2B%2B-008184?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino C++">
+  <img src="https://img.shields.io/badge/Interface-Local%20Web%20Dashboard-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Local web dashboard">
+  <img src="https://img.shields.io/badge/Connectivity-Wi--Fi-7C3AED?style=for-the-badge&logo=wifi&logoColor=white" alt="Wi-Fi">
+  <img src="https://img.shields.io/badge/Stage-Engineering%20Prototype-F59E0B?style=for-the-badge" alt="Engineering prototype">
+</p>
+
+<p>
+  <a href="https://github.com/Master-Anee">GitHub Profile</a> &nbsp; • &nbsp;
+  <a href="https://linkedin.com/in/anees-ur-rehman-21pwmct0795">LinkedIn</a> &nbsp; • &nbsp;
+  <a href="https://drive.google.com/drive/folders/1praNxHYyrrGUPNPyIvxIXTlMfx6yrW6l?usp=drive_link">Project Documentation</a>
+</p>
+
 </div>
 
 <table>
   <tr>
-    <td width="46%" align="center" valign="middle">
-      <!-- ==============================================================
-           MAIN IMAGE PLACEHOLDER
-           Replace this cell with your main project photo or banner.
-           Suggested path: assets/images/project/nano-tank-tron-hero.jpg
-           Example: <img src="assets/images/project/nano-tank-tron-hero.jpg"
-                        alt="Nano Tank Tron complete system" width="100%">
-           ============================================================== -->
-      <h2>📷 Main Project Image</h2>
-      <p><em>Paste your best complete-project image here.</em></p>
-      <p><sub>Suggested: both controller units, the PCB, and the live dashboard in one frame.</sub></p>
+    <td width="48%" align="center" valign="middle">
+      <br>
+      <h2>📸 PROJECT HERO IMAGE</h2>
+      <p><strong>PASTE YOUR BEST PROJECT PHOTO HERE</strong></p>
+      <p><sub>Recommended: controller units + custom PCB + live dashboard in one clean shot.</sub></p>
+      <p><sub>Suggested path: <code>assets/images/project/nano-tank-tron-hero.jpg</code></sub></p>
+      <br>
     </td>
-    <td width="54%" valign="middle">
-      **Nano Tank Tron** is an embedded water-management project that monitors an upper storage tank and a lower/source-water tank, then controls a water pump according to the selected operating mode, fill target, sensor readings, and protection states.
-
-      The system combines an ESP32 controller, six conductive level probes, a custom PCB, a relay interface, an OLED display, six indicator LEDs, and a responsive browser-based dashboard. It can operate as a single-controller system or as a pair of wirelessly linked ESP32 controllers.
-
-      **Designed and developed by Anees Ur Rehman**  
-      Mechatronics Engineering, University of Engineering and Technology, Peshawar
+    <td width="52%" valign="middle">
+      <h3>🚀 Meet Nano Tank Tron</h3>
+      <p><strong>Nano Tank Tron</strong> is a smart water-management project built around an ESP32 controller. It monitors an upper storage tank and a lower/source tank, then manages pump operation according to tank level, selected operating mode, fill target, and protection states.</p>
+      <p>The complete system brings together six conductive water probes, a custom PCB, relay interface, OLED display, status LEDs, local Wi-Fi connectivity, and a responsive browser dashboard.</p>
+      <p><strong>Designed & developed by</strong><br>
+      Anees Ur Rehman<br>
+      <sub>Mechatronics Engineering · University of Engineering and Technology, Peshawar, Pakistan</sub></p>
     </td>
   </tr>
 </table>
 
+<div align="center">
+
+| 💧 **6 SENSING PROBES** | 📊 **4 UPPER-TANK LEVELS** | 🧠 **2 CONTROLLER MODES** | 📱 **1 LOCAL DASHBOARD** |
+|:---:|:---:|:---:|:---:|
+| 4 upper + 2 source | 25% · 50% · 75% · 100% | Single · Dual wireless | Phone · Tablet · PC |
+
+</div>
+
 > [!IMPORTANT]
-> This README documents the uploaded `Nano_Tank_Tron.ino` firmware. That sketch is written for a **classic ESP32-WROOM-32 / ESP32 DevKit V1-style board**. It is not an ESP32-S3 pinout. Do not flash it to an ESP32-S3 or a different board without adapting and validating the GPIO assignments, peripheral setup, and hardware design.
+> **Firmware compatibility:** This README documents the uploaded `Nano_Tank_Tron.ino` sketch, which targets a **classic ESP32-WROOM-32 / ESP32 DevKit V1-style board**. It is not an ESP32-S3 pinout. Do not flash it to an ESP32-S3 or another board without adapting and validating the GPIO assignments, peripheral setup, and hardware design.
 
 > [!CAUTION]
-> This controller can switch a pump and may be connected to mains-voltage equipment. Incorrect installation can cause electric shock, fire, pump damage, or flooding. Mains and pump wiring must be designed and checked by a qualified electrician. **The Emergency ON feature intentionally overrides software interlocks**; read the safety section before operating it.
+> **Pump and electrical safety:** This controller may switch mains-powered equipment. Incorrect installation can cause electric shock, fire, pump damage, or flooding. Mains and pump wiring must be designed and checked by a qualified electrician. The **Emergency ON** feature intentionally overrides software interlocks; understand its risks before using it.
 
 ---
 
-## 📚 Table of Contents
+## ✨ Why Nano Tank Tron?
 
-- [1. Project Overview](#1-project-overview)
-- [2. Project Goals](#2-project-goals)
-- [3. Features](#3-features)
-- [4. System Architecture](#4-system-architecture)
-- [5. Controller Configurations](#5-controller-configurations)
-- [6. Water-Level Sensing](#6-water-level-sensing)
-- [7. Automatic and Manual Pump Logic](#7-automatic-and-manual-pump-logic)
-- [8. Safety, Interlocks, and Fault Handling](#8-safety-interlocks-and-fault-handling)
-- [9. Hardware Requirements](#9-hardware-requirements)
-- [10. ESP32 Pin Mapping](#10-esp32-pin-mapping)
-- [11. Sensor Wiring Reference](#11-sensor-wiring-reference)
-- [12. Building the Hardware](#12-building-the-hardware)
-- [13. Firmware Development Environment](#13-firmware-development-environment)
-- [14. Installing and Flashing the Firmware](#14-installing-and-flashing-the-firmware)
-- [15. First Boot and Device Setup](#15-first-boot-and-device-setup)
-- [16. Connecting to Home Wi-Fi](#16-connecting-to-home-wi-fi)
-- [17. Dashboard Guide](#17-dashboard-guide)
-- [18. Daily Operation](#18-daily-operation)
-- [19. Dual-Controller Pairing](#19-dual-controller-pairing)
-- [20. Settings and Maintenance](#20-settings-and-maintenance)
-- [21. Installation and Commissioning](#21-installation-and-commissioning)
-- [22. Testing Checklist](#22-testing-checklist)
-- [23. Troubleshooting](#23-troubleshooting)
-- [24. Limitations and Important Design Notes](#24-limitations-and-important-design-notes)
-- [25. Project Images and Demonstrations](#25-project-images-and-demonstrations)
-- [26. Suggested Repository Structure](#26-suggested-repository-structure)
-- [27. Security Before Publishing](#27-security-before-publishing)
-- [28. Safety Notice](#28-safety-notice)
-- [29. License](#29-license)
-- [30. Developer](#30-developer)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💦 Intelligent Tank Sensing</h3>
+      Four upper-tank thresholds and two source-tank probes provide discrete level awareness and source-water monitoring.
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ Flexible Pump Control</h3>
+      AUTO, MANUAL, timed operation, selectable fill targets, Emergency STOP, and a separate Emergency ON override.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ Protection-Oriented Logic</h3>
+      Low-source cutoff, refill confirmation, probe consistency checks, watchdog logic, and wireless peer freshness checks.
+    </td>
+    <td width="50%" valign="top">
+      <h3>📲 Local Live Dashboard</h3>
+      Monitor tank status, pump state, modes, settings, and system messages from a phone or computer on the local network.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🖥️ On-Device Feedback</h3>
+      OLED status screen and six indicator LEDs keep essential information visible at the controller.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔗 Two Deployment Options</h3>
+      Use one controller for both tanks or two wireless ESP32 nodes with separate sensing and pump-control roles.
+    </td>
+  </tr>
+</table>
+
+## 🧭 Start Here
+
+| Your goal | Jump to |
+|---|---|
+| Understand what the system does | [Project Overview](#1-project-overview) · [System Architecture](#4-system-architecture) |
+| Check components and pin connections | [Hardware Requirements](#9-hardware-requirements) · [ESP32 Pin Mapping](#10-esp32-pin-mapping) |
+| Build the controller | [Building the Hardware](#12-building-the-hardware) |
+| Install the software | [Development Environment](#13-firmware-development-environment) · [Flash Firmware](#14-installing-and-flashing-the-firmware) |
+| Connect to the dashboard | [First Boot](#15-first-boot-and-device-setup) · [Home Wi-Fi](#16-connecting-to-home-wi-fi) |
+| Operate and maintain the system | [Daily Operation](#18-daily-operation) · [Maintenance](#20-settings-and-maintenance) |
+| Diagnose a problem | [Troubleshooting](#23-troubleshooting) |
+
+<details>
+<summary><strong>📚 Full Table of Contents — expand to navigate all sections</strong></summary>
+
+1. [Project Overview](#1-project-overview)
+2. [Project Goals](#2-project-goals)
+3. [Features](#3-features)
+4. [System Architecture](#4-system-architecture)
+5. [Controller Configurations](#5-controller-configurations)
+6. [Water-Level Sensing](#6-water-level-sensing)
+7. [Automatic and Manual Pump Logic](#7-automatic-and-manual-pump-logic)
+8. [Safety, Interlocks, and Fault Handling](#8-safety-interlocks-and-fault-handling)
+9. [Hardware Requirements](#9-hardware-requirements)
+10. [ESP32 Pin Mapping](#10-esp32-pin-mapping)
+11. [Sensor Wiring Reference](#11-sensor-wiring-reference)
+12. [Building the Hardware](#12-building-the-hardware)
+13. [Firmware Development Environment](#13-firmware-development-environment)
+14. [Installing and Flashing the Firmware](#14-installing-and-flashing-the-firmware)
+15. [First Boot and Device Setup](#15-first-boot-and-device-setup)
+16. [Connecting to Home Wi-Fi](#16-connecting-to-home-wi-fi)
+17. [Dashboard Guide](#17-dashboard-guide)
+18. [Daily Operation](#18-daily-operation)
+19. [Dual-Controller Pairing](#19-dual-controller-pairing)
+20. [Settings and Maintenance](#20-settings-and-maintenance)
+21. [Installation and Commissioning](#21-installation-and-commissioning)
+22. [Testing Checklist](#22-testing-checklist)
+23. [Troubleshooting](#23-troubleshooting)
+24. [Limitations and Important Design Notes](#24-limitations-and-important-design-notes)
+25. [Project Images and Demonstrations](#25-project-images-and-demonstrations)
+26. [Suggested Repository Structure](#26-suggested-repository-structure)
+27. [Security Before Publishing](#27-security-before-publishing)
+28. [Safety Notice](#28-safety-notice)
+29. [License](#29-license)
+30. [Developer](#30-developer)
+
+</details>
 
 ---
 
-## 1. Project Overview
+<a id="1-project-overview"></a>
+## 🔍 1. Project Overview
 
 Nano Tank Tron is an ESP32-based smart water-tank monitoring and pump-control system. It reads discrete water-level points in an upper storage tank and monitors water availability in a lower/source tank. The firmware uses this information to decide when the pump may start, when it must continue running, and when it must stop.
 
@@ -121,7 +188,8 @@ The project is designed around local embedded control. The ESP32 runs the pump-c
 
 ---
 
-## 2. Project Goals
+<a id="2-project-goals"></a>
+## 🎯 2. Project Goals
 
 The project was developed to bring practical automation, monitoring, and protective logic into a compact water-tank controller.
 
@@ -138,7 +206,8 @@ The project was developed to bring practical automation, monitoring, and protect
 
 ---
 
-## 3. Features
+<a id="3-features"></a>
+## ✨ 3. Features
 
 ### Water-level monitoring
 
@@ -193,7 +262,8 @@ The project was developed to bring practical automation, monitoring, and protect
 
 ---
 
-## 4. System Architecture
+<a id="4-system-architecture"></a>
+## 🏗️ 4. System Architecture
 
 The system can be understood as five functional stages.
 
@@ -224,13 +294,31 @@ LOWER TANK PROBES                       ▼
               OLED                STATUS LEDs            WEB DASHBOARD
 ```
 
+**Visual system flow**
+
+```mermaid
+flowchart TD
+    A[Upper Tank Probes<br/>25% · 50% · 75% · 100%] --> C[ESP32 Sensing & Level Interpretation]
+    B[Source Tank Probes<br/>Low Cutoff · Refill Confirmation] --> C
+    C --> D{Mode, Target & Safety Checks}
+    D -->|All required conditions satisfied| E[Pump Relay Command]
+    D -->|Protection or fault active| F[Pump OFF / Start Blocked]
+    C --> G[OLED Display]
+    C --> H[Status LEDs]
+    C --> I[Local Web Dashboard]
+    J[ESP_UT Upper Node] -. Wireless Peer Data .-> K[ESP_LT Pump-Control Node]
+    K --> D
+```
+
 In a dual-controller installation, upper-tank state is sent from `ESP_UT` to `ESP_LT`. The `ESP_LT` controller remains the pump authority and evaluates the pump-side conditions before driving its relay output.
 
-<!-- IMAGE PLACEHOLDER: Add a system block diagram here. Suggested path: assets/images/architecture/system-block-diagram.png -->
+> 📷 **IMAGE SLOT —** Add a system block diagram here.  
+> <sub>Upload your image at `assets/images/architecture/system-block-diagram.png` and replace this placeholder with the image.</sub>
 
 ---
 
-## 5. Controller Configurations
+<a id="5-controller-configurations"></a>
+## 🔀 5. Controller Configurations
 
 The supplied firmware contains two main system modes.
 
@@ -270,15 +358,19 @@ The supplied firmware uses wireless peer communication. It includes ESP-NOW mess
 | Single | 1 | The single controller | Not required |
 | Dual wireless | 2 | `ESP_LT` | ESP-NOW and encrypted Wi-Fi peer transport |
 
-<!-- IMAGE PLACEHOLDER: Add a photo showing the single-controller installation here. -->
+> 📷 **IMAGE SLOT —** Add a photo showing the single-controller installation here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
-<!-- IMAGE PLACEHOLDER: Add a photo of the ESP_UT upper-tank node here. -->
+> 📷 **IMAGE SLOT —** Add a photo of the ESP_UT upper-tank node here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
-<!-- IMAGE PLACEHOLDER: Add a photo of the ESP_LT lower-tank/pump node here. -->
+> 📷 **IMAGE SLOT —** Add a photo of the ESP_LT lower-tank/pump node here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
 ---
 
-## 6. Water-Level Sensing
+<a id="6-water-level-sensing"></a>
+## 💧 6. Water-Level Sensing
 
 ### 6.1 Upper storage tank
 
@@ -340,15 +432,19 @@ The sensing common is normally held inactive and is pulsed during sampling. The 
 
 A higher probe reporting wet while a lower required probe reports dry can indicate an inconsistent probe pattern. Possible causes include incorrect probe heights, crossed wires, moisture in a connector, cable damage, or a failed probe. The controller can report a sensor fault and block ordinary pump operation.
 
-<!-- IMAGE PLACEHOLDER: Add a photo showing upper-tank probe positions and height markings here. -->
+> 📷 **IMAGE SLOT —** Add a photo showing upper-tank probe positions and height markings here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
-<!-- IMAGE PLACEHOLDER: Add a photo showing the two lower-tank probes here. -->
+> 📷 **IMAGE SLOT —** Add a photo showing the two lower-tank probes here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
-<!-- IMAGE PLACEHOLDER: Add an OLED close-up showing the tank-level display here. -->
+> 📷 **IMAGE SLOT —** Add an OLED close-up showing the tank-level display here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
 ---
 
-## 7. Automatic and Manual Pump Logic
+<a id="7-automatic-and-manual-pump-logic"></a>
+## ⚙️ 7. Automatic and Manual Pump Logic
 
 ### 7.1 AUTO mode
 
@@ -429,7 +525,8 @@ This feature can cause dry running, overflow, equipment damage, or flooding. It 
 
 ---
 
-## 8. Safety, Interlocks, and Fault Handling
+<a id="8-safety-interlocks-and-fault-handling"></a>
+## 🛡️ 8. Safety, Interlocks, and Fault Handling
 
 Normal pump requests are evaluated against a set of independent conditions. A blocked start may be a deliberate protection response; identify and correct the reason rather than bypassing it.
 
@@ -470,7 +567,8 @@ In dual mode, peer state is sent periodically. The firmware defines a peer state
 
 ---
 
-## 9. Hardware Requirements
+<a id="9-hardware-requirements"></a>
+## 🧰 9. Hardware Requirements
 
 The following is a functional hardware list based on the supplied firmware and project notes. It is not a substitute for the final schematic or a rated bill of materials.
 
@@ -499,15 +597,19 @@ The following is a functional hardware list based on the supplied firmware and p
 - Use a dedicated series resistor for every indicator LED.
 - GPIO12 is an ESP32 boot-strapping pin; follow the wiring note in the pin map and validate cold boot behavior.
 
-<!-- IMAGE PLACEHOLDER: Add the EasyEDA PCB layout image here. -->
+> 📷 **IMAGE SLOT —** Add the EasyEDA PCB layout image here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
-<!-- IMAGE PLACEHOLDER: Add a photo of the manufactured bare PCB here. -->
+> 📷 **IMAGE SLOT —** Add a photo of the manufactured bare PCB here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
-<!-- IMAGE PLACEHOLDER: Add close-up photos of the soldered and assembled PCB here. -->
+> 📷 **IMAGE SLOT —** Add close-up photos of the soldered and assembled PCB here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
 ---
 
-## 10. ESP32 Pin Mapping
+<a id="10-esp32-pin-mapping"></a>
+## 🔌 10. ESP32 Pin Mapping
 
 The following pin map is taken from the uploaded firmware and is specific to the **classic ESP32-WROOM-32 / DevKit V1-style board**.
 
@@ -550,7 +652,8 @@ GPIO12 is used by the supplied pin plan for the pump-status LED. The firmware co
 
 ---
 
-## 11. Sensor Wiring Reference
+<a id="11-sensor-wiring-reference"></a>
+## 🧵 11. Sensor Wiring Reference
 
 The project notes provide the following wire-color guide for the documented cable arrangement. These colors are references only; labels on the actual PCB and the matching wiring diagram take priority.
 
@@ -580,7 +683,8 @@ Some builds may use a marked multi-core cable instead of separate solid-color co
 
 ---
 
-## 12. Building the Hardware
+<a id="12-building-the-hardware"></a>
+## 🛠️ 12. Building the Hardware
 
 The documented project workflow progresses from requirements and sensor placement through PCB design, assembly, enclosure integration, firmware loading, and commissioning.
 
@@ -642,17 +746,22 @@ The current upload does not include the EasyEDA source project, Gerbers, drill f
 
 Follow the software setup and commissioning instructions in the next sections. Keep the pump disconnected or electrically isolated during initial firmware and sensor testing.
 
-<!-- IMAGE PLACEHOLDER: Add the PCB design in EasyEDA here. -->
+> 📷 **IMAGE SLOT —** Add the PCB design in EasyEDA here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
-<!-- IMAGE PLACEHOLDER: Add the 1:1 PCB paper-fit check here. -->
+> 📷 **IMAGE SLOT —** Add the 1:1 PCB paper-fit check here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
-<!-- IMAGE PLACEHOLDER: Add the delivered PCB and assembled PCB photos here. -->
+> 📷 **IMAGE SLOT —** Add the delivered PCB and assembled PCB photos here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
-<!-- IMAGE PLACEHOLDER: Add the completed enclosure and wiring photos here. -->
+> 📷 **IMAGE SLOT —** Add the completed enclosure and wiring photos here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
 ---
 
-## 13. Firmware Development Environment
+<a id="13-firmware-development-environment"></a>
+## 💻 13. Firmware Development Environment
 
 ### Required software
 
@@ -693,7 +802,8 @@ The sketch uses GPIO assignments and peripheral setup intended for the classic E
 
 ---
 
-## 14. Installing and Flashing the Firmware
+<a id="14-installing-and-flashing-the-firmware"></a>
+## ⬆️ 14. Installing and Flashing the Firmware
 
 ### 14.1 Install Arduino IDE
 
@@ -747,7 +857,8 @@ The firmware includes a browser firmware-update page that accepts a compiled ESP
 
 ---
 
-## 15. First Boot and Device Setup
+<a id="15-first-boot-and-device-setup"></a>
+## 🚀 15. First Boot and Device Setup
 
 ### 15.1 Start the controller
 
@@ -799,7 +910,8 @@ For example, a device named `Nano Tank Tron` uses a hostname based on `nanotankt
 
 ---
 
-## 16. Connecting to Home Wi-Fi
+<a id="16-connecting-to-home-wi-fi"></a>
+## 📶 16. Connecting to Home Wi-Fi
 
 The firmware can keep its own access point active while connecting to a home Wi-Fi router.
 
@@ -822,15 +934,19 @@ The firmware can keep its own access point active while connecting to a home Wi-
 - In dual mode, router credentials can be synchronized to a paired peer when the required peer connection is available.
 - Normal monitoring and pump control do not require a cloud service.
 
-<!-- IMAGE PLACEHOLDER: Add the Wi-Fi network scan screen here. -->
+> 📷 **IMAGE SLOT —** Add the Wi-Fi network scan screen here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
-<!-- IMAGE PLACEHOLDER: Add the connected-to-router status screen here. -->
+> 📷 **IMAGE SLOT —** Add the connected-to-router status screen here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
-<!-- IMAGE PLACEHOLDER: Add a phone screenshot showing local dashboard access here. Redact passwords and private network names. -->
+> 📷 **IMAGE SLOT —** Add a phone screenshot showing local dashboard access here. Redact passwords and private network names.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
 ---
 
-## 17. Dashboard Guide
+<a id="17-dashboard-guide"></a>
+## 📊 17. Dashboard Guide
 
 The dashboard is served by the ESP32 itself. It is designed for mobile and desktop browsers and does not require a separate mobile application.
 
@@ -894,17 +1010,22 @@ The Security Settings section is restricted to company-level authentication. It 
 
 Changing a system mode or role can stop the pump, remove the existing peer association, and restart the controller. Make these changes only while the installation is in a safe maintenance state.
 
-<!-- IMAGE PLACEHOLDER: Add the main dashboard screenshot here. -->
+> 📷 **IMAGE SLOT —** Add the main dashboard screenshot here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
-<!-- IMAGE PLACEHOLDER: Add the All Tabs/navigation screenshot here. -->
+> 📷 **IMAGE SLOT —** Add the All Tabs/navigation screenshot here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
-<!-- IMAGE PLACEHOLDER: Add the Live Data dashboard screenshot here. -->
+> 📷 **IMAGE SLOT —** Add the Live Data dashboard screenshot here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
-<!-- IMAGE PLACEHOLDER: Add the device settings screenshot here. -->
+> 📷 **IMAGE SLOT —** Add the device settings screenshot here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
 ---
 
-## 18. Daily Operation
+<a id="18-daily-operation"></a>
+## 🎛️ 18. Daily Operation
 
 ### Recommended normal operating sequence
 
@@ -948,7 +1069,8 @@ Do not repeatedly press Pump ON. Restore source water and verify the required lo
 
 ---
 
-## 19. Dual-Controller Pairing
+<a id="19-dual-controller-pairing"></a>
+## 🔗 19. Dual-Controller Pairing
 
 Use these instructions only for a two-controller wireless installation.
 
@@ -989,13 +1111,16 @@ The pairing process uses the target controller's device password to derive the p
 
 If a peer is replaced, unpair/reset the old association using the documented maintenance procedure before pairing the replacement.
 
-<!-- IMAGE PLACEHOLDER: Add the dual-controller pairing scan screen here. -->
+> 📷 **IMAGE SLOT —** Add the dual-controller pairing scan screen here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
-<!-- IMAGE PLACEHOLDER: Add a photo showing both paired controller units here. -->
+> 📷 **IMAGE SLOT —** Add a photo showing both paired controller units here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
 ---
 
-## 20. Settings and Maintenance
+<a id="20-settings-and-maintenance"></a>
+## 🔧 20. Settings and Maintenance
 
 ### 20.1 Common operator settings
 
@@ -1031,7 +1156,8 @@ The web updater accepts a compiled `.bin` image through the restricted firmware-
 
 ---
 
-## 21. Installation and Commissioning
+<a id="21-installation-and-commissioning"></a>
+## 🏡 21. Installation and Commissioning
 
 > [!CAUTION]
 > Disconnect and isolate all hazardous electrical power before wiring or changing the installation. A qualified electrician must make and inspect mains and pump connections. This README is not a mains wiring diagram.
@@ -1091,11 +1217,13 @@ Only connect the pump after the low-voltage controller, sensors, relay logic, pr
 - Inspect for leaks, abnormal pump sound, heating, or unexpected relay operation.
 - Do not leave the installation unattended until it has been fully validated under realistic conditions.
 
-<!-- IMAGE PLACEHOLDER: Add the overall installation/wiring overview here. -->
+> 📷 **IMAGE SLOT —** Add the overall installation/wiring overview here.  
+> <sub>Paste or upload the corresponding project image here.</sub>
 
 ---
 
-## 22. Testing Checklist
+<a id="22-testing-checklist"></a>
+## ✅ 22. Testing Checklist
 
 Use this checklist to record actual test results. Do not mark a test as passed unless it has been performed on the relevant hardware and firmware revision.
 
@@ -1125,7 +1253,8 @@ For a formal test record, add the hardware revision, firmware commit/hash, date,
 
 ---
 
-## 23. Troubleshooting
+<a id="23-troubleshooting"></a>
+## 🧯 23. Troubleshooting
 
 | Symptom | Possible cause | Recommended action |
 |---|---|---|
@@ -1148,7 +1277,8 @@ Do not bypass an interlock to force a pump run. If the displayed state does not 
 
 ---
 
-## 24. Limitations and Important Design Notes
+<a id="24-limitations-and-important-design-notes"></a>
+## 📝 24. Limitations and Important Design Notes
 
 - Tank level is estimated from four discrete conductive probes; it is not a continuous measurement.
 - The dashboard's animated water flow represents controller/pump-command state. It is not measured flow unless a separate flow sensor is added and integrated.
@@ -1163,65 +1293,89 @@ Do not bypass an interlock to force a pump run. If the displayed state does not 
 
 ---
 
-## 25. Project Images and Demonstrations
+<a id="25-project-images-and-demonstrations"></a>
+## 🖼️ 25. Project Images and Demonstrations
 
-Add project photos to the repository and replace the placeholders below. Keeping images in topic folders makes the README easier to maintain.
+A strong project gallery makes the hardware, development process, and dashboard immediately understandable. Upload your photos to the paths below, then replace each **PASTE IMAGE HERE** label with an image tag. For example:
 
-### Project overview and prototypes
+```html
+<img src="assets/images/project/nano-tank-tron-hero.jpg" alt="Nano Tank Tron complete system" width="100%">
+```
 
-<!-- IMAGE PLACEHOLDER: assets/images/project/both-devices-and-pcb.jpg — two Nano Tank Tron units and PCB design -->
+### 🧩 Project overview and controller units
 
-<!-- IMAGE PLACEHOLDER: assets/images/project/single-controller.jpg — single controller setup -->
+<table>
+  <tr>
+    <td align="center" width="50%"><strong>Complete project and PCB</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/project/both-devices-and-pcb.jpg</code></sub></td>
+    <td align="center" width="50%"><strong>Single-controller setup</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/project/single-controller.jpg</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>ESP_UT — upper-tank node</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/project/upper-tank-node.jpg</code></sub></td>
+    <td align="center"><strong>ESP_LT — lower-tank / pump node</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/project/lower-tank-node.jpg</code></sub></td>
+  </tr>
+</table>
 
-<!-- IMAGE PLACEHOLDER: assets/images/project/upper-tank-node.jpg — upper tank wireless node -->
+### 💧 Sensors, display, and enclosure
 
-<!-- IMAGE PLACEHOLDER: assets/images/project/lower-tank-node.jpg — lower tank wireless node -->
+<table>
+  <tr>
+    <td align="center" width="50%"><strong>Upper-tank sensor cable</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/devices/upper-tank-sensor-cable.jpg</code></sub></td>
+    <td align="center" width="50%"><strong>Controller enclosure and cables</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/devices/lower-tank-controller.jpg</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>OLED tank-status display</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/devices/oled-display.jpg</code></sub></td>
+    <td align="center"><strong>Probe layout / height reference</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/devices/probe-layout.jpg</code></sub></td>
+  </tr>
+</table>
 
-### Sensors, display, and enclosure
+### 🧰 PCB design and manufacturing
 
-<!-- IMAGE PLACEHOLDER: assets/images/devices/upper-tank-sensor-cable.jpg — upper tank unit and sensor cable -->
+<table>
+  <tr>
+    <td align="center" width="50%"><strong>EasyEDA PCB layout</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/pcb/easyeda-layout-full.jpg</code></sub></td>
+    <td align="center" width="50%"><strong>PCB routing and connector detail</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/pcb/easyeda-layout-detail.jpg</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>1:1 paper fit check</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/pcb/paper-fit-check.jpg</code></sub></td>
+    <td align="center"><strong>Manufactured bare PCB</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/pcb/manufactured-pcb.jpg</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Assembled PCB — top view</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/pcb/assembled-pcb-top.jpg</code></sub></td>
+    <td align="center"><strong>Assembled PCB — side view</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/pcb/assembled-pcb-side.jpg</code></sub></td>
+  </tr>
+</table>
 
-<!-- IMAGE PLACEHOLDER: assets/images/devices/lower-tank-controller.jpg — enclosure and attached cables -->
+### 📲 Dashboard and operation
 
-<!-- IMAGE PLACEHOLDER: assets/images/devices/oled-display.jpg — OLED tank-status display -->
+<table>
+  <tr>
+    <td align="center" width="50%"><strong>Dashboard home screen</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/dashboard/dashboard-home.jpg</code></sub></td>
+    <td align="center" width="50%"><strong>Dashboard navigation tabs</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/dashboard/dashboard-tabs.jpg</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Live tank and pump animation</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/dashboard/live-animation.jpg</code></sub></td>
+    <td align="center"><strong>Live data and telemetry</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/dashboard/live-data.jpg</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Device settings screen</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/dashboard/device-settings.jpg</code></sub></td>
+    <td align="center"><strong>Wi-Fi settings screen</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/dashboard/wifi-settings.jpg</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><strong>Dashboard accessed through the home network</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/dashboard/home-network-access.jpg</code></sub></td>
+  </tr>
+</table>
 
-<!-- IMAGE PLACEHOLDER: assets/images/devices/probe-layout.jpg — probe layout / printed reference -->
+### 🏡 Installation and demonstrations
 
-### PCB design and manufacturing
+<table>
+  <tr>
+    <td align="center" width="50%"><strong>Complete installation overview</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/installation/system-installation.jpg</code></sub></td>
+    <td align="center" width="50%"><strong>Phone Wi-Fi setup</strong><br><br>📷 <strong>PASTE IMAGE HERE</strong><br><sub><code>assets/images/installation/wifi-setup-phone.jpg</code></sub></td>
+  </tr>
+</table>
 
-<!-- IMAGE PLACEHOLDER: assets/images/pcb/easyeda-layout-full.jpg — complete EasyEDA PCB layout -->
-
-<!-- IMAGE PLACEHOLDER: assets/images/pcb/easyeda-layout-detail.jpg — component and connector detail -->
-
-<!-- IMAGE PLACEHOLDER: assets/images/pcb/paper-fit-check.jpg — 1:1 paper layout comparison -->
-
-<!-- IMAGE PLACEHOLDER: assets/images/pcb/manufactured-pcb.jpg — received bare PCB -->
-
-<!-- IMAGE PLACEHOLDER: assets/images/pcb/assembled-pcb-top.jpg — assembled PCB -->
-
-<!-- IMAGE PLACEHOLDER: assets/images/pcb/assembled-pcb-side.jpg — assembled PCB side view -->
-
-### Dashboard and operation
-
-<!-- IMAGE PLACEHOLDER: assets/images/dashboard/dashboard-home.jpg — dashboard landing page -->
-
-<!-- IMAGE PLACEHOLDER: assets/images/dashboard/dashboard-tabs.jpg — dashboard navigation -->
-
-<!-- IMAGE PLACEHOLDER: assets/images/dashboard/live-animation.jpg — live tank/pump animation -->
-
-<!-- IMAGE PLACEHOLDER: assets/images/dashboard/live-data.jpg — live data and telemetry -->
-
-<!-- IMAGE PLACEHOLDER: assets/images/dashboard/device-settings.jpg — device settings page -->
-
-<!-- IMAGE PLACEHOLDER: assets/images/dashboard/wifi-settings.jpg — Wi-Fi connection page -->
-
-<!-- IMAGE PLACEHOLDER: assets/images/dashboard/home-network-access.jpg — dashboard from a device on the home Wi-Fi -->
-
-### Installation and demonstrations
-
-<!-- IMAGE PLACEHOLDER: assets/images/installation/system-installation.jpg — controller, probes, and pump installation overview -->
-
-<!-- IMAGE PLACEHOLDER: assets/images/installation/wifi-setup-phone.jpg — phone connection/setup screen; redact credentials -->
+> [!WARNING]
+> Before uploading screenshots or videos publicly, redact Wi-Fi passwords, dashboard credentials, private network names, confidential serials, and any other private information.
 
 Project media folders supplied by the developer:
 
@@ -1235,7 +1389,8 @@ Access to the Google Drive folders depends on their sharing permissions. Before 
 
 ---
 
-## 26. Suggested Repository Structure
+<a id="26-suggested-repository-structure"></a>
+## 🗂️ 26. Suggested Repository Structure
 
 A clean repository layout could look like this:
 
@@ -1284,7 +1439,8 @@ Suggested repository practices:
 
 ---
 
-## 27. Security Before Publishing
+<a id="27-security-before-publishing"></a>
+## 🔐 27. Security Before Publishing
 
 The uploaded firmware contains hard-coded default device credentials and a separate company-level support credential. **Do not publish or distribute the firmware unchanged as a production-ready secure release.** The actual credential strings are intentionally not reproduced in this README.
 
@@ -1305,7 +1461,8 @@ A `.gitignore` file should exclude private credential/configuration files, local
 
 ---
 
-## 28. Safety Notice
+<a id="28-safety-notice"></a>
+## ⚠️ 28. Safety Notice
 
 This project controls a pump and may be installed near mains-voltage equipment. Mains electricity, motors, water, and conductive sensor wiring create hazards that must be handled correctly.
 
@@ -1324,7 +1481,8 @@ This README is for educational and engineering documentation. It is not a substi
 
 ---
 
-## 29. License
+<a id="29-license"></a>
+## 📄 29. License
 
 No license has been selected in the supplied project material. Until a license is added to the repository, users should not assume they have permission to reuse, modify, manufacture, or redistribute the firmware, PCB design, images, or documentation.
 
@@ -1332,7 +1490,8 @@ Choose and add a license only after deciding how the firmware, hardware design, 
 
 ---
 
-## 30. Developer
+<a id="30-developer"></a>
+## 👨‍💻 30. Developer
 
 **Anees Ur Rehman**  
 Mechatronics Engineering  
@@ -1344,7 +1503,12 @@ University of Engineering and Technology, Peshawar, Pakistan
 ---
 
 <div align="center">
-  <h3>💧 NANO TANK TRON</h3>
-  <p><strong>Smart water management through embedded systems, electronics, and automation.</strong></p>
-  <p><sub>Designed and developed by Anees Ur Rehman</sub></p>
+  <h2>💧 NANO TANK TRON</h2>
+  <p><strong>Smarter sensing. Safer control. Better water management.</strong></p>
+  <p>Designed & developed by <strong>Anees Ur Rehman</strong></p>
+  <p>
+    <a href="https://github.com/Master-Anee">GitHub</a> &nbsp; • &nbsp;
+    <a href="https://linkedin.com/in/anees-ur-rehman-21pwmct0795">LinkedIn</a>
+  </p>
+  <sub>Built with embedded systems, electronics, and a passion for automation.</sub>
 </div>
